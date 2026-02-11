@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFINITY EVOLVE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bg-black text-white font-inter selection:bg-neon-blue selection:text-black">
+    <!-- Custom Cursor - Removed -->
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-transparent transition-all duration-300">
+        <div class="flex justify-between items-center px-6 py-4 w-full">
+            <a href="#home"
+                class="text-2xl font-orbitron font-bold text-white magnetic hover:text-purple-400 transition-colors">INFINITY
+                EVOLVE</a>
+            <div class="hidden md:flex space-x-8 ml-auto font-orbitron text-sm tracking-widest">
+                <a href="#home" class="nav-link magnetic text-white/70 hover:text-white transition-colors">HOME</a>
+                <a href="#about" class="nav-link magnetic text-white/70 hover:text-white transition-colors">ABOUT</a>
+                <a href="#contact"
+                    class="nav-link magnetic text-white/70 hover:text-white transition-colors">CONTACT</a>
+            </div>
+            <button class="md:hidden ml-auto text-white" id="mobile-menu-button">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="fixed inset-0 bg-black/95 z-40 hidden" id="mobile-menu">
+        <div class="flex flex-col items-center justify-center h-full space-y-8">
+            <a href="#home"
+                class="text-2xl font-orbitron magnetic hover-sound hover:text-purple-400 transition-colors">HOME</a>
+            <a href="#about"
+                class="text-2xl font-orbitron magnetic hover-sound hover:text-purple-400 transition-colors">ABOUT</a>
+            <a href="#contact"
+                class="text-2xl font-orbitron magnetic hover-sound hover:text-purple-400 transition-colors">CONTACT</a>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main id="app">
+        <!-- Content will be dynamically loaded here -->
+    </main>
+
+    <!-- Scripts -->
+    <script type="module" src="./src/main.js"></script>
+</body>
+
+</html>
